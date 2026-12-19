@@ -9,14 +9,14 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "iperf";
-  version = "3.21";
+  version = "3.22.2";
 
   strictDeps = true;
   __structuredAttrs = true;
 
   src = fetchurl {
     url = "https://downloads.es.net/pub/iperf/iperf-${finalAttrs.version}.tar.gz";
-    hash = "sha256-ZW5EBevWIBId587KPq9DqI956huFfQQaagsTFIAazdg=";
+    hash = "sha256-ucHMbH4WFS4P/3khvTqI2dJCxGcO303274FeidmyYKQ=";
   };
 
   buildInputs = [ openssl ] ++ lib.optionals stdenv.hostPlatform.isLinux [ lksctp-tools ];
